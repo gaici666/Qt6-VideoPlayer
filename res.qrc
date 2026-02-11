@@ -1,0 +1,9 @@
+<RCC>
+    <qresource prefix="/Background">
+        <file>sunny.png</file>
+        <file>grass.png</file>
+    </qresource>
+    <qresource prefix="/controls_Background">
+        <file>blue.png</file>
+    </qresource>
+</RCC>
